@@ -1,0 +1,19 @@
+# edtech-account-delete
+
+> Async Rust account deletion flow that revokes learner sessions and the account credential.
+
+## What this repository proves
+
+User outcome: A focused deletion decision with a visible request boundary and cutover checklist.
+Use case: gdpr learner deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.session.list_for_user`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.create, account.keys.revoke
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

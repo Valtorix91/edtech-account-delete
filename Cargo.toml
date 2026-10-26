@@ -1,0 +1,14 @@
+[package]
+name = "edtech-account-delete"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "account-delete"
+path = "src/main.rs"
